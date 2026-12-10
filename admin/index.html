@@ -20,7 +20,7 @@
         <span class="w-9 h-9 rounded-xl bg-[#FB5607] text-white font-bold flex items-center justify-center">TL</span>
         <div>
           <h1 class="text-lg font-bold leading-none">Painel da Tia Lica</h1>
-          <span id="admin-user-email" class="text-xs text-slate-500">Autenticado via Google OAuth</span>
+          <span id="admin-user-email" class="text-xs text-slate-500">Depoimentos & Blog</span>
         </div>
       </div>
       <div class="flex items-center gap-3">
@@ -36,62 +36,15 @@
   <div id="toast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm px-5 py-3.5 rounded-2xl shadow-xl text-sm font-semibold text-white"></div>
 
   <main class="max-w-4xl mx-auto px-4 pt-8 space-y-8">
-    <!-- Dica Google Fotos -->
     <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 text-xs sm:text-sm text-amber-900 space-y-1">
-      <p class="font-bold">💡 Como usar fotos do Google Fotos ou Instagram:</p>
-      <p>Abra a foto pública no navegador, toque/clique com botão direito sobre a imagem e selecione <strong>"Copiar endereço da imagem"</strong> (links diretos terminam ou começam com <code>lh3.googleusercontent.com/...</code>). Evite links curtos <code>photos.app.goo.gl</code>.</p>
+      <p class="font-bold">💡 Dica para fotos nos artigos do Blog:</p>
+      <p>Abra a foto pública no navegador, clique com o botão direito e selecione <strong>"Copiar endereço da imagem"</strong>. Os dados fixos da vitrine (telefone, textos e fotos principais <code>/img/hero.jpg</code> e <code>/img/livia.jpg</code>) são mantidos diretamente no código do site.</p>
     </div>
 
-    <!-- 1. Configurações Gerais -->
-    <section class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm space-y-4">
-      <h2 class="text-xl font-bold text-[#FB5607]">1. WhatsApp e Redes Sociais</h2>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Número WhatsApp (55 + DDD + Número)</label>
-          <input id="cfg-whatsapp" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm" placeholder="5524999999999" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Arroba Instagram</label>
-          <input id="cfg-ig-handle" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm" placeholder="@turmadatialica" />
-        </div>
-      </div>
-      <div>
-        <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Mensagem Padrão do Botão Flutuante</label>
-        <input id="cfg-greeting" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm" />
-      </div>
-    </section>
-
-    <!-- 2. Capa (Hero) e Apresentação -->
-    <section class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm space-y-4">
-      <h2 class="text-xl font-bold text-[#00B4D8]">2. Capa e Apresentação da Tia Lica</h2>
-      <div>
-        <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Título Principal (Hero)</label>
-        <input id="hero-title" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm" />
-      </div>
-      <div>
-        <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Subtítulo (Hero)</label>
-        <textarea id="hero-subtitle" rows="2" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm"></textarea>
-      </div>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-500 mb-1">URL da Foto Principal (Hero)</label>
-          <input id="hero-img" type="url" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm" />
-        </div>
-        <div>
-          <label class="block text-xs font-bold uppercase text-slate-500 mb-1">URL da Foto de Perfil (Tia Lica)</label>
-          <input id="about-img" type="url" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm" />
-        </div>
-      </div>
-      <div>
-        <label class="block text-xs font-bold uppercase text-slate-500 mb-1">Texto de Apresentação (1 parágrafo por linha)</label>
-        <textarea id="about-paragraphs" rows="4" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm"></textarea>
-      </div>
-    </section>
-
-    <!-- 3. Depoimentos -->
+    <!-- Depoimentos -->
     <section class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm space-y-4">
       <div class="flex items-center justify-between">
-        <h2 class="text-xl font-bold text-[#8338EC]">3. Depoimentos de Pais</h2>
+        <h2 class="text-xl font-bold text-[#8338EC]">1. Depoimentos de Pais</h2>
         <button type="button" id="add-testimonial-btn" class="text-xs font-bold bg-purple-100 text-[#8338EC] px-3 py-1.5 rounded-full hover:bg-purple-200 cursor-pointer">
           + Novo Depoimento
         </button>
@@ -99,10 +52,10 @@
       <div id="testimonials-list" class="space-y-4"></div>
     </section>
 
-    <!-- 4. Blog & Dicas -->
+    <!-- Blog & Dicas -->
     <section class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm space-y-4">
       <div class="flex items-center justify-between">
-        <h2 class="text-xl font-bold text-[#FB5607]">4. Artigos do Blog</h2>
+        <h2 class="text-xl font-bold text-[#FB5607]">2. Artigos do Blog</h2>
         <button type="button" id="add-post-btn" class="text-xs font-bold bg-orange-100 text-[#FB5607] px-3 py-1.5 rounded-full hover:bg-orange-200 cursor-pointer">
           + Novo Artigo
         </button>
@@ -126,25 +79,13 @@
       try {
         const res = await fetch("/data/site-content.json", { cache: "no-cache" });
         currentData = await res.json();
-        populateForm(currentData);
+        currentData.testimonials = currentData.testimonials || [];
+        currentData.blogPosts = currentData.blogPosts || [];
+        renderTestimonialsEditor();
+        renderPostsEditor();
       } catch (e) {
         showToast("Erro ao carregar conteúdo atual.", true);
       }
-    }
-
-    function populateForm(data) {
-      document.getElementById("cfg-whatsapp").value = data.config.whatsappNumber || "";
-      document.getElementById("cfg-ig-handle").value = data.config.instagramHandle || "";
-      document.getElementById("cfg-greeting").value = data.config.defaultGreeting || "";
-
-      document.getElementById("hero-title").value = data.hero.title || "";
-      document.getElementById("hero-subtitle").value = data.hero.subtitle || "";
-      document.getElementById("hero-img").value = data.hero.heroImageUrl || "";
-      document.getElementById("about-img").value = data.about.photoUrl || "";
-      document.getElementById("about-paragraphs").value = (data.about.paragraphs || []).join("\n");
-
-      renderTestimonialsEditor();
-      renderPostsEditor();
     }
 
     function renderTestimonialsEditor() {
@@ -159,10 +100,10 @@
             <button type="button" onclick="removeTestimonial(${idx})" class="text-xs text-red-600 font-bold hover:underline cursor-pointer">Remover</button>
           </div>
           <div class="grid sm:grid-cols-2 gap-2.5">
-            <input type="text" value="${item.author}" onchange="currentData.testimonials[${idx}].author = this.value" placeholder="Nome (ex: Camila Mendes)" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
-            <input type="text" value="${item.context}" onchange="currentData.testimonials[${idx}].context = this.value" placeholder="Contexto (ex: Mãe do Theo - 5 anos)" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
+            <input type="text" value="${(item.author || '').replace(/"/g, '&quot;')}" onchange="currentData.testimonials[${idx}].author = this.value" placeholder="Nome (ex: Camila Mendes)" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
+            <input type="text" value="${(item.context || '').replace(/"/g, '&quot;')}" onchange="currentData.testimonials[${idx}].context = this.value" placeholder="Contexto (ex: Mãe do Theo - 5 anos)" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
           </div>
-          <textarea rows="2" onchange="currentData.testimonials[${idx}].quote = this.value" placeholder="Texto do depoimento..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm">${item.quote}</textarea>
+          <textarea rows="2" onchange="currentData.testimonials[${idx}].quote = this.value" placeholder="Texto do depoimento..." class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm">${item.quote || ''}</textarea>
         `;
         container.appendChild(div);
       });
@@ -196,11 +137,11 @@
             <button type="button" onclick="removePost(${idx})" class="text-xs text-red-600 font-bold hover:underline cursor-pointer">Excluir artigo</button>
           </div>
           <div class="grid sm:grid-cols-3 gap-2.5">
-            <input type="text" value="${post.tag}" onchange="currentData.blogPosts[${idx}].tag = this.value" placeholder="Categoria (ex: Dicas)" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
-            <input type="text" value="${post.title}" onchange="currentData.blogPosts[${idx}].title = this.value" placeholder="Título do artigo" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
+            <input type="text" value="${(post.tag || '').replace(/"/g, '&quot;')}" onchange="currentData.blogPosts[${idx}].tag = this.value" placeholder="Categoria (ex: Dicas)" class="px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
+            <input type="text" value="${(post.title || '').replace(/"/g, '&quot;')}" onchange="currentData.blogPosts[${idx}].title = this.value" placeholder="Título do artigo" class="sm:col-span-2 px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
           </div>
-          <input type="url" value="${post.coverImageUrl}" onchange="currentData.blogPosts[${idx}].coverImageUrl = this.value" placeholder="URL da imagem de capa (Google Fotos público)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
-          <input type="text" value="${post.summary}" onchange="currentData.blogPosts[${idx}].summary = this.value" placeholder="Resumo curto do card" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
+          <input type="url" value="${(post.coverImageUrl || '').replace(/"/g, '&quot;')}" onchange="currentData.blogPosts[${idx}].coverImageUrl = this.value" placeholder="URL da imagem de capa" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
+          <input type="text" value="${(post.summary || '').replace(/"/g, '&quot;')}" onchange="currentData.blogPosts[${idx}].summary = this.value" placeholder="Resumo curto do card" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm" />
           <textarea rows="3" onchange="currentData.blogPosts[${idx}].body = this.value.split('\n').filter(Boolean)" placeholder="Texto completo (1 parágrafo por linha)" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white text-sm">${(post.body || []).join("\n")}</textarea>
         `;
         container.appendChild(div);
@@ -225,21 +166,10 @@
       renderPostsEditor();
     });
 
-    // Publicar alterações via Pages Function protegida por Google OAuth (Cloudflare Access)
     document.getElementById("save-btn").addEventListener("click", async () => {
       const btn = document.getElementById("save-btn");
       btn.disabled = true;
       btn.textContent = "Publicando...";
-
-      currentData.config.whatsappNumber = document.getElementById("cfg-whatsapp").value.replace(/\D/g, "");
-      currentData.config.instagramHandle = document.getElementById("cfg-ig-handle").value.trim();
-      currentData.config.defaultGreeting = document.getElementById("cfg-greeting").value.trim();
-
-      currentData.hero.title = document.getElementById("hero-title").value.trim();
-      currentData.hero.subtitle = document.getElementById("hero-subtitle").value.trim();
-      currentData.hero.heroImageUrl = document.getElementById("hero-img").value.trim();
-      currentData.about.photoUrl = document.getElementById("about-img").value.trim();
-      currentData.about.paragraphs = document.getElementById("about-paragraphs").value.split("\n").map(s => s.trim()).filter(Boolean);
 
       try {
         const res = await fetch("/api/content", {

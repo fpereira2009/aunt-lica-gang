@@ -1,6 +1,6 @@
 {
   "config": {
-    "whatsappNumber": "5524999999999",
+    "whatsappNumber": "5519971072552",
     "instagramHandle": "@turmadatialica",
     "instagramUrl": "https://www.instagram.com/turmadatialica",
     "defaultGreeting": "Olá, Tia Lica! Vim pelo site e gostaria de saber mais sobre a recreação infantil."
@@ -9,7 +9,7 @@
     "badgeText": "Acompanhe nossas festas no Instagram",
     "title": "Brincadeiras de verdade para transformar a festa em memória inesquecível!",
     "subtitle": "Animação infantil cheia de carinho, energia e criatividade. Trazemos gincanas, pintura facial, balões e oficinas lúdicas para crianças se divertirem longe das telas enquanto os pais aproveitam a festa tranquilos.",
-    "heroImageUrl": "https://photos.google.com/share/AF1QipNdQHcxhqicDUugNcexBamYKKzIyDNkR44p3bT5aBW6jtnBmLCFMUt_K3nDmNgPow/photo/AF1QipM37yPLdOc9obCtbW77EJ60bgQ9oqnxvbPuXaE?key=SUo0ekZvcFFmYzJ6Wm01OFhnb19SMW5TVHlKb0pn",
+    "heroImageUrl": "/img/hero.jpg",
     "highlights": [
       "Materiais higienizados",
       "Todas as idades",
@@ -19,7 +19,7 @@
   "about": {
     "badge": "Prazer, eu sou a Tia Lica!",
     "title": "Carinho, paciência e muita energia para encantar cada criança",
-    "photoUrl": "https://www.instagram.com/turmadatialica?jplx=ZGZ2dHVnbGN3c2Vn",
+    "photoUrl": "/img/livia.jpg",
     "paragraphs": [
       "A Turma da Tia Lica nasceu da paixão por ver crianças rindo, correndo e criando juntas de forma saudável e acolhedora. Mais do que apenas entreter, nosso compromisso é integrar todas as crianças da festa — inclusive as mais tímidas — respeitando o ritmo de cada faixa etária.",
       "Levamos todo o material necessário, chegamos com antecedência para preparar o espaço e cuidamos de cada detalhe da programação para que o aniversariante seja o grande protagonista do dia."
