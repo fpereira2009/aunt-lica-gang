@@ -1,0 +1,142 @@
+{
+  "config": {
+    "whatsappNumber": "5524999999999",
+    "instagramHandle": "@turmadatialica",
+    "instagramUrl": "https://www.instagram.com/turmadatialica",
+    "defaultGreeting": "Olá, Tia Lica! Vim pelo site e gostaria de saber mais sobre a recreação infantil."
+  },
+  "hero": {
+    "badgeText": "Acompanhe nossas festas no Instagram",
+    "title": "Brincadeiras de verdade para transformar a festa em memória inesquecível!",
+    "subtitle": "Animação infantil cheia de carinho, energia e criatividade. Trazemos gincanas, pintura facial, balões e oficinas lúdicas para crianças se divertirem longe das telas enquanto os pais aproveitam a festa tranquilos.",
+    "heroImageUrl": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=80",
+    "highlights": [
+      "Materiais higienizados",
+      "Todas as idades",
+      "Festas, escolas e eventos"
+    ]
+  },
+  "about": {
+    "badge": "Prazer, eu sou a Tia Lica!",
+    "title": "Carinho, paciência e muita energia para encantar cada criança",
+    "photoUrl": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80",
+    "paragraphs": [
+      "A Turma da Tia Lica nasceu da paixão por ver crianças rindo, correndo e criando juntas de forma saudável e acolhedora. Mais do que apenas entreter, nosso compromisso é integrar todas as crianças da festa — inclusive as mais tímidas — respeitando o ritmo de cada faixa etária.",
+      "Levamos todo o material necessário, chegamos com antecedência para preparar o espaço e cuidamos de cada detalhe da programação para que o aniversariante seja o grande protagonista do dia."
+    ],
+    "badges": [
+      {
+        "value": "100%",
+        "label": "Brincadeiras ativas"
+      },
+      {
+        "value": "Seguro",
+        "label": "Tintas hipoalergênicas"
+      },
+      {
+        "value": "Sob medida",
+        "label": "Roteiro por idade"
+      }
+    ]
+  },
+  "activities": [
+    {
+      "id": "pintura-facial",
+      "icon": "🎨",
+      "title": "Pintura Facial Artística",
+      "description": "Desenhos delicados e super-heróis feitos com tintas próprias para a pele infantil, fáceis de remover e hipoalergênicas."
+    },
+    {
+      "id": "escultura-baloes",
+      "icon": "🎈",
+      "title": "Escultura de Balões",
+      "description": "Cachorrinhos, espadas, flores, coroas e bichinhos modelados na hora que viram lembrancinhas divertidas para os convidados."
+    },
+    {
+      "id": "gincanas-tesouro",
+      "icon": "🏃‍♂️",
+      "title": "Gincanas e Caça ao Tesouro",
+      "description": "Desafios em equipe, pistas temáticas personalizadas com o tema da festa e dinâmicas cooperativas onde todo mundo vence."
+    },
+    {
+      "id": "oficinas-criativas",
+      "icon": "🧪",
+      "title": "Oficinas Criativas",
+      "description": "Oficina de Slime, massinha caseira, pintura em tela ou pulseirinhas para estimular a criatividade e a concentração."
+    },
+    {
+      "id": "espaco-baby",
+      "icon": "🧸",
+      "title": "Espaço Baby & Kids",
+      "description": "Cantinho acolhedor com tapete emborrachado, túneis, brinquedos pedagógicos e contação de histórias para os pequenos de 1 a 3 anos."
+    },
+    {
+      "id": "hora-parabens",
+      "icon": "🎂",
+      "title": "Hora do Parabéns Animada",
+      "description": "Organizamos a turma para fotos incríveis e conduzimos um parabéns cheio de ritmo e alegria junto com a família."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "dep-01",
+      "author": "Camila Mendes",
+      "context": "Mãe do Theo (5 anos)",
+      "rating": 5,
+      "quote": "A Tia Lica foi simplesmente maravilhosa no aniversário de 5 anos do meu filho! As crianças não pegaram no celular um minuto sequer e até os mais tímidos entraram na caça ao tesouro."
+    },
+    {
+      "id": "dep-02",
+      "author": "Renata Almeida",
+      "context": "Mãe da Sofia (7 anos)",
+      "rating": 5,
+      "quote": "Pontualidade impecável, muito carinho e organização. A pintura facial ficou linda e super delicada. Todos os convidados elogiaram a energia da equipe!"
+    },
+    {
+      "id": "dep-03",
+      "author": "Lucas Ferreira",
+      "context": "Pai da Helena (4 anos)",
+      "rating": 5,
+      "quote": "Fizemos a festa no salão do prédio e estávamos com medo de faltar espaço, mas a Tia Lica adaptou todas as brincadeiras perfeitamente. Contrataremos novamente com certeza!"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "brincadeiras-apartamento",
+      "tag": "Dicas de Festa",
+      "title": "5 brincadeiras que funcionam muito bem em salão de apartamento",
+      "summary": "Espaço reduzido não significa festa parada! Veja como adaptar dinâmicas divertidas sem risco e com muita risada.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80",
+      "publishedAt": "2026-12-10",
+      "body": [
+        "Muitos pais ficam na dúvida se vale a pena contratar recreação quando a festa acontece no salão de festas do prédio. A resposta é: com certeza!",
+        "Em espaços menores, substituímos corridas longas por brincadeiras de roda musical, caça ao tesouro com charadas inteligentes, estátua temática, pintura facial e oficinas criativas como slime ou massinha.",
+        "Dessa forma, as crianças gastam energia de forma organizada e segura, sem esbarrar nas mesas dos convidados."
+      ]
+    },
+    {
+      "id": "melhor-momento-recreacao",
+      "tag": "Guia por Idade",
+      "title": "Qual o melhor momento da festa para começar a recreação?",
+      "summary": "Saiba como planejar o cronograma do evento para que as crianças aproveitem o lanche e as brincadeiras sem cansar antes do parabéns.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1464349153735-7db50ed83c84?auto=format&fit=crop&w=800&q=80",
+      "publishedAt": "2026-12-08",
+      "body": [
+        "O ideal é iniciar a recreação cerca de 30 a 40 minutos após o horário marcado no convite. Assim, a maioria dos amiguinhos já chegou e o entrosamento acontece naturalmente.",
+        "Fazemos uma pausa estratégica na metade do evento para que todos possam comer e beber água com tranquilidade, retomando em seguida com atividades mais calmas antes de puxar o parabéns."
+      ]
+    },
+    {
+      "id": "festas-sem-telas",
+      "tag": "Infância Saudável",
+      "title": "Por que festas sem telas criam lembranças muito mais fortes?",
+      "summary": "Quando tiramos o celular de cena, a imaginação toma conta e até os adultos entram na brincadeira.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=80",
+      "publishedAt": "2026-12-05",
+      "body": [
+        "No dia a dia, as crianças já passam horas diante de tablets e celulares. A festa de aniversário é a oportunidade perfeita para resgatar o brincar olho no olho.",
+        "Brincadeiras cooperativas desenvolvem empatia, liderança, trabalho em equipe e garantem aquelas fotos espontâneas de sorriso verdadeiro que toda família ama guardar."
+      ]
+    }
+  ]
+}

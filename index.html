@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turma da Tia Lica | Recreação Infantil e Animação de Festas</title>
+  <meta name="description" content="Recreação infantil, pintura facial, gincanas, escultura de balões e muita alegria longe das telas com a Turma da Tia Lica. Peça seu orçamento!" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              yellow: '#FFB703',
+              yellowLight: '#FFF8E6',
+              coral: '#FB5607',
+              coralDark: '#E04800',
+              teal: '#00B4D8',
+              tealLight: '#E0F7FA',
+              purple: '#8338EC',
+              ink: '#1E293B',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .blob-shape { border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%; }
+    .card-hover { transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card-hover:hover { transform: translateY(-4px); }
+  </style>
+</head>
+<body class="bg-[#FFFDF9] text-brand-ink font-sans antialiased selection:bg-brand-yellow selection:text-brand-ink">
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-amber-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-gradient-to-tr from-brand-coral to-brand-yellow flex items-center justify-center text-white font-display font-bold text-xl shadow-md group-hover:rotate-6 transition-transform">
+          TL
+        </div>
+        <div>
+          <span class="font-display font-bold text-xl sm:text-2xl text-brand-ink tracking-tight block leading-none">
+            Turma da <span class="text-brand-coral">Tia Lica</span>
+          </span>
+          <span class="text-xs text-slate-500 font-medium">Recreação & Animação Infantil</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#sobre" class="hover:text-brand-coral transition-colors">A Tia Lica</a>
+        <a href="#atividades" class="hover:text-brand-coral transition-colors">Atividades</a>
+        <a href="#depoimentos" class="hover:text-brand-coral transition-colors">Depoimentos</a>
+        <a href="#blog" class="hover:text-brand-coral transition-colors">Dicas & Blog</a>
+        <a href="#orcamento" class="bg-brand-coral hover:bg-brand-coralDark text-white px-5 py-2.5 rounded-full shadow-sm transition-all">
+          Pedir Orçamento
+        </a>
+      </nav>
+
+      <button id="mobile-menu-btn" aria-label="Abrir menu" class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-amber-50">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-amber-100 px-6 py-4 space-y-3">
+      <a href="#sobre" class="block py-2 font-semibold text-slate-700 hover:text-brand-coral">A Tia Lica</a>
+      <a href="#atividades" class="block py-2 font-semibold text-slate-700 hover:text-brand-coral">Atividades</a>
+      <a href="#depoimentos" class="block py-2 font-semibold text-slate-700 hover:text-brand-coral">Depoimentos</a>
+      <a href="#blog" class="block py-2 font-semibold text-slate-700 hover:text-brand-coral">Dicas & Blog</a>
+      <a href="#orcamento" class="block text-center bg-brand-coral text-white font-bold py-3 rounded-full">
+        Solicitar Orçamento
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-24">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-yellow/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-40 -left-24 w-80 h-80 bg-brand-teal/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+        <a id="hero-ig-link" href="https://www.instagram.com/turmadatialica" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-amber-100/80 hover:bg-amber-200/80 text-amber-900 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-colors">
+          <span>✨ <span id="hero-badge">Acompanhe nossas festas no Instagram</span></span>
+          <span id="hero-ig-handle" class="underline">@turmadatialica</span>
+        </a>
+
+        <h1 id="hero-title" class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.4rem] text-brand-ink leading-[1.12]">
+          Brincadeiras de verdade para transformar a festa em <span class="text-brand-coral">memória inesquecível!</span>
+        </h1>
+
+        <p id="hero-subtitle" class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          Animação infantil cheia de carinho, energia e criatividade.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+          <a href="#orcamento"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-coral hover:bg-brand-coralDark text-white font-bold text-base px-8 py-4 rounded-full shadow-lg shadow-orange-500/25 transition-all">
+            <span>🎈 Pedir Orçamento Agora</span>
+          </a>
+          <a href="#atividades"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-amber-50 text-brand-ink border-2 border-amber-200 font-bold text-base px-7 py-3.5 rounded-full transition-all">
+            <span>Conhecer Atividades</span>
+          </a>
+        </div>
+
+        <div id="hero-highlights" class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-slate-600 font-medium"></div>
+      </div>
+
+      <div class="lg:col-span-5 relative">
+        <div class="relative mx-auto max-w-md">
+          <img id="hero-image" src="" alt="Crianças brincando animadas na festa com a Turma da Tia Lica"
+               class="w-full h-[400px] sm:h-[450px] object-cover blob-shape shadow-2xl border-8 border-white bg-amber-50" />
+
+          <div class="absolute -bottom-5 -left-4 sm:-left-6 bg-white p-4 rounded-2xl shadow-xl border border-amber-100 flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 p-0.5">
+              <div class="w-full h-full bg-white rounded-full flex items-center justify-center text-lg">🎉</div>
+            </div>
+            <div>
+              <p id="card-ig-handle" class="font-display font-bold text-sm text-brand-ink">@turmadatialica</p>
+              <p class="text-xs text-slate-500">Veja nossos vídeos e bastidores</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CARD DE APRESENTAÇÃO (TIA LICA) ================= -->
+  <section id="sobre" class="py-16 bg-brand-yellowLight/70 border-y border-amber-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="bg-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl shadow-amber-900/5 border border-amber-100 grid md:grid-cols-12 gap-8 items-center">
+        <div class="md:col-span-4 flex flex-col items-center text-center">
+          <div class="relative">
+            <img id="about-photo" src="" alt="Foto da Tia Lica"
+                 class="w-44 h-44 sm:w-52 sm:h-52 rounded-full object-cover border-4 border-brand-yellow shadow-lg bg-amber-50" />
+            <span class="absolute bottom-2 right-2 bg-brand-teal text-white text-xs font-bold px-3 py-1 rounded-full shadow">
+              Recreadora
+            </span>
+          </div>
+          <a id="about-ig-link" href="https://www.instagram.com/turmadatialica" target="_blank" rel="noopener noreferrer"
+             class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-brand-coral hover:underline">
+            <span>Seguir <span id="about-ig-handle">@turmadatialica</span></span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+          </a>
+        </div>
+
+        <div class="md:col-span-8 space-y-4">
+          <span id="about-badge" class="inline-block text-xs font-bold uppercase tracking-wider text-brand-teal bg-brand-tealLight px-3 py-1 rounded-full">
+            Prazer, eu sou a Tia Lica!
+          </span>
+          <h2 id="about-title" class="font-display font-bold text-2xl sm:text-3xl text-brand-ink"></h2>
+          <div id="about-paragraphs" class="space-y-4 text-slate-600 leading-relaxed"></div>
+          <div id="about-badges" class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ATIVIDADES PRESTADAS ================= -->
+  <section id="atividades" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-coral bg-orange-100 px-3 py-1 rounded-full">
+          O que fazemos na festa
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-ink">
+          Atividades para todas as idades e espaços
+        </h2>
+        <p class="text-slate-600">
+          Adaptamos as brincadeiras para salões de festas, apartamentos, sítios, escolas ou restaurantes.
+        </p>
+      </div>
+
+      <div id="activities-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <div class="mt-12 bg-gradient-to-r from-brand-teal to-sky-500 rounded-3xl p-8 sm:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-lg">
+        <div class="text-center md:text-left space-y-1">
+          <h3 class="font-display font-bold text-2xl sm:text-3xl">Quer montar um pacote personalizado?</h3>
+          <p class="text-sky-50 text-sm sm:text-base">Me conte a idade do aniversariante e o local da festa que eu te envio as opções!</p>
+        </div>
+        <a href="#orcamento" class="shrink-0 bg-brand-yellow hover:bg-amber-400 text-brand-ink font-bold px-7 py-3.5 rounded-full shadow-md transition-all">
+          Consultar Disponibilidade
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEPOIMENTOS ================= -->
+  <section id="depoimentos" class="py-20 bg-slate-50 border-y border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-purple bg-purple-100 px-3 py-1 rounded-full">
+          Quem já contratou recomenda
+        </span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-ink">
+          O que as mamães e papais dizem
+        </h2>
+      </div>
+
+      <div id="testimonials-grid" class="grid md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ================= BLOG & DICAS DE FESTA ================= -->
+  <section id="blog" class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+        <div class="space-y-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-teal bg-brand-tealLight px-3 py-1 rounded-full">
+            Blog da Tia Lica
+          </span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl text-brand-ink">
+            Dicas para organizar uma festa incrível
+          </h2>
+        </div>
+        <a id="blog-ig-link" href="https://www.instagram.com/turmadatialica" target="_blank" rel="noopener noreferrer"
+           class="text-sm font-bold text-brand-coral hover:underline">
+          Mais dicas no @turmadatialica →
+        </a>
+      </div>
+
+      <div id="blog-grid" class="grid md:grid-cols-3 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- ================= FORMULÁRIO DE CONTATO INTEGRADO AO WHATSAPP ================= -->
+  <section id="orcamento" class="py-20 bg-brand-yellowLight/80 border-t border-amber-100">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-white rounded-3xl shadow-xl border border-amber-100 overflow-hidden grid md:grid-cols-12">
+        <div class="md:col-span-5 bg-gradient-to-br from-brand-coral to-orange-500 text-white p-8 sm:p-10 flex flex-col justify-between">
+          <div class="space-y-4">
+            <span class="inline-block bg-white/20 text-white text-xs font-bold px-3 py-1 rounded-full">
+              Orçamento Rápido
+            </span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl leading-tight">
+              Vamos levar alegria para a sua festa!
+            </h2>
+            <p class="text-orange-50 text-sm leading-relaxed">
+              Preencha os dados ao lado e clique em enviar. Você será redirecionado direto para o WhatsApp da <strong>Tia Lica</strong> com o resumo do seu pedido pronto!
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-8 text-sm">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center">📱</span>
+              <div>
+                <p class="font-bold">Atendimento direto</p>
+                <p class="text-orange-100 text-xs">Resposta rápida pelo WhatsApp</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-white/15 flex items-center justify-center">📸</span>
+              <div>
+                <p id="form-ig-handle" class="font-bold">@turmadatialica</p>
+                <p class="text-orange-100 text-xs">Confira nossa agenda e stories</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="whatsapp-form" class="md:col-span-7 p-8 sm:p-10 space-y-4">
+          <div>
+            <label for="nome" class="block text-xs font-bold uppercase text-slate-600 mb-1">Seu Nome *</label>
+            <input type="text" id="nome" required placeholder="Ex: Mariana Silva"
+                   class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-coral focus:ring-2 focus:ring-orange-100 outline-none text-sm" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="data" class="block text-xs font-bold uppercase text-slate-600 mb-1">Data do Evento *</label>
+              <input type="date" id="data" required
+                     class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-coral focus:ring-2 focus:ring-orange-100 outline-none text-sm" />
+            </div>
+            <div>
+              <label for="bairro" class="block text-xs font-bold uppercase text-slate-600 mb-1">Cidade / Bairro *</label>
+              <input type="text" id="bairro" required placeholder="Ex: Manejo / Resende"
+                     class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-coral focus:ring-2 focus:ring-orange-100 outline-none text-sm" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="criancas" class="block text-xs font-bold uppercase text-slate-600 mb-1">Qtd. média de crianças</label>
+              <select id="criancas" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-coral outline-none text-sm bg-white">
+                <option value="Até 15 crianças">Até 15 crianças</option>
+                <option value="15 a 25 crianças" selected>15 a 25 crianças</option>
+                <option value="25 a 40 crianças">25 a 40 crianças</option>
+                <option value="Acima de 40 crianças">Acima de 40 crianças</option>
+              </select>
+            </div>
+            <div>
+              <label for="atividade" class="block text-xs font-bold uppercase text-slate-600 mb-1">Interesse Principal</label>
+              <select id="atividade" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-coral outline-none text-sm bg-white">
+                <option value="Pacote Completo (Recreação + Pintura + Balões)">Pacote Completo</option>
+                <option value="Recreação e Gincanas">Recreação e Gincanas</option>
+                <option value="Pintura Facial e Balões">Pintura Facial e Balões</option>
+                <option value="Oficina de Slime / Criativa">Oficina de Slime / Criativa</option>
+                <option value="Espaço Baby">Espaço Baby</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="observacoes" class="block text-xs font-bold uppercase text-slate-600 mb-1">Idade do aniversariante ou detalhes</label>
+            <textarea id="observacoes" rows="2" placeholder="Ex: Festa de 6 anos, tema Dinossauros, duração de 3 horas..."
+                      class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-coral focus:ring-2 focus:ring-orange-100 outline-none text-sm"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-4 rounded-xl shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2 transition-all cursor-pointer">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <span>Enviar Pedido pelo WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-ink text-slate-300 py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="text-center md:text-left">
+        <p class="font-display font-bold text-xl text-white">Turma da <span class="text-brand-yellow">Tia Lica</span></p>
+        <p class="text-xs text-slate-400 mt-1">Recreação Infantil, Pintura Facial e Animação de Eventos</p>
+      </div>
+
+      <div class="flex items-center gap-6 text-sm font-medium">
+        <a id="footer-ig-link" href="https://www.instagram.com/turmadatialica" target="_blank" rel="noopener noreferrer" class="hover:text-brand-yellow transition-colors">
+          Instagram (@turmadatialica)
+        </a>
+        <a href="#atividades" class="hover:text-brand-yellow transition-colors">Atividades</a>
+        <a href="#orcamento" class="hover:text-brand-yellow transition-colors">Orçamento</a>
+      </div>
+
+      <p class="text-xs text-slate-500">
+        © <span id="year"></span> Turma da Tia Lica. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+  <a id="floating-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"
+     class="fixed bottom-5 right-5 z-40 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl hover:scale-105 transition-transform flex items-center gap-2">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline font-bold text-sm pr-1">Orçamento</span>
+  </a>
+
+  <!-- ================= MODAL LEITURA DO BLOG ================= -->
+  <div id="blog-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
+      <button id="close-modal" aria-label="Fechar artigo" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-600 cursor-pointer">
+        ✕
+      </button>
+      <span id="modal-tag" class="inline-block text-xs font-bold uppercase text-brand-coral bg-orange-100 px-3 py-1 rounded-full mb-3"></span>
+      <h3 id="modal-title" class="font-display font-bold text-2xl sm:text-3xl text-brand-ink mb-4"></h3>
+      <div id="modal-content" class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed"></div>
+      <div class="mt-8 pt-5 border-t border-slate-100 flex justify-between items-center">
+        <span class="text-xs text-slate-400">Por Tia Lica • @turmadatialica</span>
+        <a href="#orcamento" onclick="document.getElementById('blog-modal').classList.add('hidden')"
+           class="bg-brand-coral text-white text-sm font-bold px-5 py-2.5 rounded-full">
+          Pedir orçamento
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    const FALLBACK_SVG = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='400' viewBox='0 0 600 400'%3E%3Crect width='600' height='400' fill='%23FFF8E6'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='28' font-weight='bold' fill='%23FB5607'%3ETurma da Tia Lica 🎈%3C/text%3E%3C/svg%3E";
+
+    let SITE_DATA = null;
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Menu mobile
+    const mobileBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileBtn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    // Helper seguro contra XSS e fallback de imagem
+    function applyImageWithFallback(imgEl, url) {
+      imgEl.loading = "lazy";
+      imgEl.onerror = () => { imgEl.onerror = null; imgEl.src = FALLBACK_SVG; };
+      imgEl.src = url || FALLBACK_SVG;
+    }
+
+    async function initSite() {
+      try {
+        const res = await fetch("/data/site-content.json", { cache: "no-cache" });
+        SITE_DATA = await res.json();
+        renderAll(SITE_DATA);
+      } catch (err) {
+        console.error("Erro ao carregar site-content.json:", err);
+      }
+    }
+
+    function renderAll(data) {
+      const { config, hero, about, activities, testimonials, blogPosts } = data;
+
+      // Config & Links
+      const waHref = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(config.defaultGreeting)}`;
+      document.getElementById("floating-wa").href = waHref;
+      ["hero-ig-link", "about-ig-link", "blog-ig-link", "footer-ig-link"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = config.instagramUrl;
+      });
+      ["hero-ig-handle", "card-ig-handle", "about-ig-handle", "form-ig-handle"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = config.instagramHandle;
+      });
+
+      // Hero
+      document.getElementById("hero-badge").textContent = hero.badgeText;
+      document.getElementById("hero-title").textContent = hero.title;
+      document.getElementById("hero-subtitle").textContent = hero.subtitle;
+      applyImageWithFallback(document.getElementById("hero-image"), hero.heroImageUrl);
+
+      const hlContainer = document.getElementById("hero-highlights");
+      hlContainer.innerHTML = "";
+      (hero.highlights || []).forEach(item => {
+        const span = document.createElement("span");
+        span.className = "flex items-center gap-1.5";
+        span.innerHTML = `<span class="text-emerald-500 font-bold">✓</span> ${item}`;
+        hlContainer.appendChild(span);
+      });
+
+      // About
+      document.getElementById("about-badge").textContent = about.badge;
+      document.getElementById("about-title").textContent = about.title;
+      applyImageWithFallback(document.getElementById("about-photo"), about.photoUrl);
+
+      const pContainer = document.getElementById("about-paragraphs");
+      pContainer.innerHTML = "";
+      (about.paragraphs || []).forEach(text => {
+        const p = document.createElement("p");
+        p.textContent = text;
+        pContainer.appendChild(p);
+      });
+
+      const badgeColors = [
+        { bg: "bg-amber-50", text: "text-brand-coral" },
+        { bg: "bg-sky-50", text: "text-brand-teal" },
+        { bg: "bg-purple-50", text: "text-brand-purple" }
+      ];
+      const bContainer = document.getElementById("about-badges");
+      bContainer.innerHTML = "";
+      (about.badges || []).forEach((b, idx) => {
+        const c = badgeColors[idx % badgeColors.length];
+        const div = document.createElement("div");
+        div.className = `${c.bg} rounded-2xl p-3 text-center`;
+        div.innerHTML = `<span class="block font-display font-bold text-lg ${c.text}">${b.value}</span><span class="text-xs text-slate-600 font-medium">${b.label}</span>`;
+        bContainer.appendChild(div);
+      });
+
+      // Activities
+      const actColors = ["bg-amber-100", "bg-sky-100", "bg-orange-100", "bg-purple-100", "bg-emerald-100", "bg-pink-100"];
+      const actGrid = document.getElementById("activities-grid");
+      actGrid.innerHTML = "";
+      (activities || []).forEach((act, idx) => {
+        const card = document.createElement("div");
+        card.className = "bg-white rounded-3xl p-7 border border-slate-100 shadow-md card-hover";
+        card.innerHTML = `
+          <div class="w-14 h-14 rounded-2xl ${actColors[idx % actColors.length]} text-3xl flex items-center justify-center mb-5">${act.icon}</div>
+          <h3 class="font-display font-bold text-xl mb-2">${act.title}</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">${act.description}</p>
+        `;
+        actGrid.appendChild(card);
+      });
+
+      // Testimonials
+      const testColors = [
+        { bg: "bg-amber-100", text: "text-brand-coral" },
+        { bg: "bg-sky-100", text: "text-brand-teal" },
+        { bg: "bg-purple-100", text: "text-brand-purple" }
+      ];
+      const testGrid = document.getElementById("testimonials-grid");
+      testGrid.innerHTML = "";
+      (testimonials || []).forEach((t, idx) => {
+        const c = testColors[idx % testColors.length];
+        const initials = t.author.split(" ").map(n => n[0]).slice(0, 2).join("").toUpperCase();
+        const stars = "★".repeat(t.rating || 5);
+        const card = document.createElement("div");
+        card.className = "bg-white p-7 rounded-3xl shadow-sm border border-slate-100 flex flex-col justify-between";
+        card.innerHTML = `
+          <div>
+            <div class="text-brand-yellow text-lg mb-3">${stars}</div>
+            <p class="text-slate-600 text-sm leading-relaxed italic">"${t.quote}"</p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-100 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full ${c.bg} ${c.text} font-bold flex items-center justify-center">${initials}</div>
+            <div>
+              <p class="font-bold text-sm text-brand-ink">${t.author}</p>
+              <p class="text-xs text-slate-500">${t.context}</p>
+            </div>
+          </div>
+        `;
+        testGrid.appendChild(card);
+      });
+
+      // Blog
+      const blogGrid = document.getElementById("blog-grid");
+      blogGrid.innerHTML = "";
+      (blogPosts || []).forEach((post, index) => {
+        const article = document.createElement("article");
+        article.className = "bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-md card-hover flex flex-col";
+        article.innerHTML = `
+          <img src="${post.coverImageUrl || FALLBACK_SVG}" onerror="this.onerror=null;this.src='${FALLBACK_SVG}'" loading="lazy" alt="${post.title}" class="w-full h-48 object-cover bg-amber-50" />
+          <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <span class="text-xs font-bold text-brand-coral">${post.tag}</span>
+              <h3 class="font-display font-bold text-lg text-brand-ink leading-snug">${post.title}</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">${post.summary}</p>
+            </div>
+            <button data-post-index="${index}" class="open-post-btn text-left text-sm font-bold text-brand-teal hover:text-brand-coral transition-colors cursor-pointer">
+              Ler artigo completo →
+            </button>
+          </div>
+        `;
+        blogGrid.appendChild(article);
+      });
+
+      document.querySelectorAll(".open-post-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const post = blogPosts[btn.dataset.postIndex];
+          document.getElementById("modal-tag").textContent = post.tag;
+          document.getElementById("modal-title").textContent = post.title;
+          document.getElementById("modal-content").innerHTML = (post.body || []).map(p => `<p>${p}</p>`).join("");
+          document.getElementById("blog-modal").classList.remove("hidden");
+        });
+      });
+    }
+
+    // Modal close events
+    const modal = document.getElementById("blog-modal");
+    document.getElementById("close-modal").addEventListener("click", () => modal.classList.add("hidden"));
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.add("hidden"); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") modal.classList.add("hidden"); });
+
+    // Formulário 100% WhatsApp
+    document.getElementById("whatsapp-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const waNumber = SITE_DATA?.config?.whatsappNumber || "5524999999999";
+      const nome = document.getElementById("nome").value.trim();
+      const dataRaw = document.getElementById("data").value;
+      const bairro = document.getElementById("bairro").value.trim();
+      const criancas = document.getElementById("criancas").value;
+      const atividade = document.getElementById("atividade").value;
+      const obs = document.getElementById("observacoes").value.trim();
+
+      const dataFormatada = dataRaw ? dataRaw.split("-").reverse().join("/") : "A definir";
+
+      const mensagem = [
+        `Olá, Tia Lica! 🎈 Vim pelo site da *Turma da Tia Lica* e gostaria de um orçamento:`,
+        ``,
+        `👤 *Nome:* ${nome}`,
+        `📅 *Data da festa:* ${dataFormatada}`,
+        `📍 *Cidade/Bairro:* ${bairro}`,
+        `👧👦 *Crianças:* ${criancas}`,
+        `🎨 *Interesse:* ${atividade}`,
+        obs ? `📝 *Detalhes:* ${obs}` : null
+      ].filter(Boolean).join("\n");
+
+      const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    initSite();
+  </script>
+</body>
+</html>
